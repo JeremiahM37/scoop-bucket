@@ -1,19 +1,19 @@
 {
-    "version": "2.10.7",
+    "version": "2.10.9",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/JeremiahM37/lectern/releases/download/v2.10.7/lectern_windows_amd64.zip",
+            "url": "https://github.com/JeremiahM37/lectern/releases/download/v2.10.9/lectern_windows_amd64.zip",
             "bin": [
                 "lectern.exe"
             ],
-            "hash": "8acaa600712250c6081c3d3333b2acd49cba4ceb03ba61b5eaa1e28279943818"
+            "hash": "c2254ed11856f2e7a39be5b36ea49a1b01359429a1540fcd3b58d3c76487bdaf"
         },
         "arm64": {
-            "url": "https://github.com/JeremiahM37/lectern/releases/download/v2.10.7/lectern_windows_arm64.zip",
+            "url": "https://github.com/JeremiahM37/lectern/releases/download/v2.10.9/lectern_windows_arm64.zip",
             "bin": [
                 "lectern.exe"
             ],
-            "hash": "50254a55c9bcddc6092e1f69d636562302140c3ae05c4b61d69a15ef28b85874"
+            "hash": "cc79218298769a893c1ae8481d02ad107917a1f0b9ad5c8cc1771c762bcdd786"
         }
     },
     "homepage": "https://github.com/JeremiahM37/lectern",
