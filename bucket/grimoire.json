@@ -1,21 +1,21 @@
 {
-    "version": "1.17.0",
+    "version": "1.18.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/JeremiahM37/grimoire/releases/download/v1.17.0/grimoire_windows_amd64.zip",
+            "url": "https://github.com/JeremiahM37/grimoire/releases/download/v1.18.0/grimoire_windows_amd64.zip",
             "bin": [
                 "grimoire-mcp.exe",
                 "grimoire.exe"
             ],
-            "hash": "17e7d0768f1ec956f29c8ee5ba8ffc73dbc9cb1e7fce6290b3ac5fe73306fad4"
+            "hash": "982844a14e888b5de43516dd5304dc70afa282a6e1cc781161387c4b011aeca6"
         },
         "arm64": {
-            "url": "https://github.com/JeremiahM37/grimoire/releases/download/v1.17.0/grimoire_windows_arm64.zip",
+            "url": "https://github.com/JeremiahM37/grimoire/releases/download/v1.18.0/grimoire_windows_arm64.zip",
             "bin": [
                 "grimoire-mcp.exe",
                 "grimoire.exe"
             ],
-            "hash": "4e83ea3406e60ec12ef147659445594ea9a6224f5364d4f335260fd36695605b"
+            "hash": "789c2f4d62d67a24c1e47b6a4340341fd94fb50b84578667f70fffecf460e086"
         }
     },
     "homepage": "https://github.com/JeremiahM37/grimoire",
